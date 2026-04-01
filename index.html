@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kalahari Pype | Industrial Piping Solutions</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        /* Custom Colors: "Kalahari Sunset" Palette */
+        .text-kalahari-orange { color: #E67E22; }
+        .bg-kalahari-orange { background-color: #E67E22; }
+        .text-kalahari-yellow { color: #F1C40F; }
+        .bg-kalahari-yellow { background-color: #F1C40F; }
+        .border-kalahari { border-color: #E67E22; }
+
+        /* The "Forward and Tilt Left" Hover Effect */
+        .pype-hover:hover {
+            transform: scale(1.1) rotate(-4deg);
+            z-index: 10;
+            box-shadow: 0 20px 25px -5px rgba(0, 0, 0, 0.2);
+        }
+
+        /* Smooth transitions for everything */
+        .transition-all { transition: all 0.4s ease-in-out; }
+    </style>
+</head>
+<body class="bg-orange-50 text-gray-900 border-[12px] border-kalahari min-h-screen">
+
+    <nav class="bg-white shadow-md fixed w-full z-50 top-0 left-0 border-b-2 border-kalahari">
+        <div class="container mx-auto px-6 py-4 flex justify-between items-center">
+            <a href="#" class="text-2xl font-black tracking-tighter text-gray-800 hover:text-kalahari-orange transition-all">
+                KALAHARI <span class="text-kalahari-orange">PYPE</span>
+            </a>
+            <div class="hidden md:flex space-x-8 font-bold uppercase text-sm tracking-widest">
+                <a href="#about" class="hover:text-kalahari-orange transition-all">The Company</a>
+                <a href="#services" class="hover:text-kalahari-orange transition-all">Solutions</a>
+                <a href="#gallery" class="hover:text-kalahari-orange transition-all">Projects</a>
+                <a href="#contact" class="hover:text-kalahari-orange transition-all">Get a Quote</a>
+            </div>
+        </div>
+    </nav>
+
+    <header class="relative bg-gray-900 text-white pt-48 pb-32 px-6 overflow-hidden">
+        <div class="absolute inset-0 opacity-20 bg-[url('https://www.transparenttextures.com/patterns/carbon-fibre.png')]"></div>
+        <div class="container mx-auto text-center relative z-10">
+            <h1 class="text-6xl font-black mb-6 uppercase italic">Built for the <span class="text-kalahari-yellow">Extreme</span></h1>
+            <p class="text-xl max-w-2xl mx-auto mb-10 text-gray-300">
+                Premium HDPE and PVC piping solutions engineered to withstand the harshest African environments.
+            </p>
+            <a href="#contact" class="bg-kalahari-orange hover:bg-orange-600 text-white font-black py-4 px-10 rounded-sm transition-all uppercase tracking-widest shadow-lg">
+                Start Your Project
+            </a>
+        </div>
+    </header>
+
+    <section id="about" class="py-24 bg-white">
+        <div class="container mx-auto px-6">
+            <div class="flex flex-col md:flex-row items-center gap-16">
+                <div class="md:w-1/2">
+                    <h2 class="text-4xl font-black mb-6 uppercase border-l-8 border-kalahari pl-6">Reliability in Every Joint</h2>
+                    <p class="text-lg text-gray-600 leading-relaxed mb-6">
+                        Based in the heart of the region, Kalahari Pype  has provided high-durability piping for over 15 years. We specialize in agricultural irrigation, mining infrastructure, and municipal water systems.
+                    </p>
+                    <p class="text-lg text-gray-600 leading-relaxed">
+                        Our pipes aren't just conduits; they are the lifelines of industry and farming in the desert.
+                    </p>
+                </div>
+                <div class="md:w-1/2">
+                    <img src="https://images.unsplash.com/photo-1542013936693-884638332954?q=80&w=800" alt="Industrial Pipes" class="rounded shadow-2xl border-4 border-gray-100">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="services" class="py-24 bg-orange-50">
+        <div class="container mx-auto px-6">
+            <h2 class="text-center text-4xl font-black mb-16 uppercase">Our Solutions</h2>
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-10">
+                <div class="bg-white p-10 border-b-4 border-kalahari shadow-sm hover:shadow-2xl transition-all">
+                    <div class="text-kalahari-orange text-4xl mb-4">⚒️</div>
+                    <h3 class="text-xl font-black mb-4 uppercase">HDPE Supply</h3>
+                    <p class="text-gray-600">High-Density Polyethylene pipes for mining and high-pressure water transport.</p>
+                </div>
+                <div class="bg-white p-10 border-b-4 border-kalahari shadow-sm hover:shadow-2xl transition-all">
+                    <div class="text-kalahari-orange text-4xl mb-4">🚜</div>
+                    <h3 class="text-xl font-black mb-4 uppercase">Irrigation Systems</h3>
+                    <p class="text-gray-600">Customized PVC layouts designed for large-scale crop hydration and efficiency.</p>
+                </div>
+                <div class="bg-white p-10 border-b-4 border-kalahari shadow-sm hover:shadow-2xl transition-all">
+                    <div class="text-kalahari-orange text-4xl mb-4">💧</div>
+                    <h3 class="text-xl font-black mb-4 uppercase">Borehole Piping</h3>
+                    <p class="text-gray-600">Specialized deep-well solutions for groundwater extraction in rural areas.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="gallery" class="py-24 bg-white">
+        <div class="container mx-auto px-6">
+            <h2 class="text-4xl font-black text-center mb-4 uppercase">Project Showcase</h2>
+            <p class="text-center text-gray-500 mb-16">Hover to inspect our workmanship</p>
+
+            <div class="grid grid-cols-2 md:grid-cols-3 gap-8">
+                <img src="p1.jpg" alt="Pipe 1" class="w-full h-64 object-cover rounded transition-all cursor-crosshair pype-hover border-2 border-gray-200">
+                <img src="p2.jpg" alt="Pipe 2" class="w-full h-64 object-cover rounded transition-all cursor-crosshair pype-hover border-2 border-gray-200">
+                <img src="p3.jpg" alt="Pipe 3" class="w-full h-64 object-cover rounded transition-all cursor-crosshair pype-hover border-2 border-gray-200">
+                <img src="p4.jpg" alt="Pipe 4" class="w-full h-64 object-cover rounded transition-all cursor-crosshair pype-hover border-2 border-gray-200">
+                <img src="p5.jpg" alt="Pipe 5" class="w-full h-64 object-cover rounded transition-all cursor-crosshair pype-hover border-2 border-gray-200">
+                <img src="pipe7.jpg" alt="Pipe 6" class="w-full h-64 object-cover rounded transition-all cursor-crosshair pype-hover border-2 border-gray-200">
+            </div>
+        </div>
+    </section>
+
+    <section id="contact" class="py-24 bg-gray-900 text-white">
+        <div class="container mx-auto px-6">
+            <div class="max-w-4xl mx-auto bg-white text-gray-900 p-12 rounded shadow-2xl">
+                <h2 class="text-3xl font-black mb-8 uppercase text-center">Request Technical Specs</h2>
+                <form class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                    <input type="text" placeholder="Full Name" class="p-4 border-2 border-gray-200 focus:border-kalahari-orange outline-none">
+                    <input type="email" placeholder="Business Email" class="p-4 border-2 border-gray-200 focus:border-kalahari-orange outline-none">
+                    <select class="p-4 border-2 border-gray-200 focus:border-kalahari-orange outline-none md:col-span-2">
+                        <option>Interested in HDPE</option>
+                        <option>Interested in PVC</option>
+                        <option>Custom Irrigation Design</option>
+                    </select>
+                    <textarea placeholder="Tell us about your project requirements..." rows="4" class="p-4 border-2 border-gray-200 focus:border-kalahari-orange outline-none md:col-span-2"></textarea>
+                    <button class="md:col-span-2 bg-kalahari-orange text-white font-black py-4 uppercase tracking-tighter hover:bg-orange-600 transition-all">Submit Inquiry</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <footer class="bg-white py-16 border-t-4 border-kalahari">
+        <div class="container mx-auto px-6 grid grid-cols-1 md:grid-cols-3 gap-12 text-gray-700">
+            <div>
+                <h4 class="font-black text-kalahari-orange uppercase mb-4">Our Yard</h4>
+                <p>32 9th Rd, Industria</p>
+                <p>Kroonstad, 9499</p>
+                <p>Free State</p>
+                <p>South Africa</p>
+            </div>
+            <div>
+                <h4 class="font-black text-kalahari-orange uppercase mb-4">Direct Lines</h4>
+                <p><strong>Office:</strong> 083 287 7831</p>
+                <p><strong>Support:</strong> +27 82 555 9876</p>
+                <p><strong>Email:</strong> sales@kalaharipype.co.za</p>
+            </div>
+            <div>
+                <h4 class="font-black text-kalahari-orange uppercase mb-4">Trading Hours</h4>
+                <p>Mon - Fri: 07:30 - 17:00</p>
+                <p>Sat: 08:00 - 12:00</p>
+                <p>Sun: Closed</p>
+            </div>
+        </div>
+        <div class="text-center mt-12 pt-8 border-t border-gray-100 text-sm text-gray-400">
+            &copy; 2026 KALAHARI PYPE SOLUTIONS. ALL RIGHTS RESERVED.
+        </div>
+    </footer>
+
+</body>
+</html>
